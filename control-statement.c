@@ -1,0 +1,20 @@
+#include <stdio.h>
+
+void main() {
+    int a, b;
+
+    printf("Enter First Number:     ");
+    scanf("%d", &a);
+
+    printf("Enter Second Number:    ");
+    scanf("%d", &b);
+
+    if(a > b ) {
+        printf("%d is greater than %d", a,b);
+    } else if (a == b)
+    {
+     printf("%d is equal to %d", a,b);
+    } else{
+        printf("%d is less than %d", a,b);
+    }
+}
